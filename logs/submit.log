@@ -1,0 +1,140 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-20T12:57:37+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-20T12:57:37+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 000986 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000986 --output ./derivatives bash './code/run.sh' '.' '000986' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000986/draft/dandiset.yaml?versionId=Yr7X6eJ74R4FWq0sBqJArCfy5RK0NipJ'"...
+2026-12-20T12:57:37+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000986 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA11/sub-LA11_ses-2_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA11/sub-LA11_ses-1_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA11/sub-LA11_ses-3_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA12/sub-LA12_ses-1_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA12/sub-LA12_ses-2_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA12/sub-LA12_ses-3_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA3/sub-LA3_ses-3_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA12/sub-LA12_ses-4_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA8/sub-LA8_ses-1_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA8/sub-LA8_ses-2_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA9/sub-LA9_ses-3_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA9/sub-LA9_ses-1_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA9/sub-LA9_ses-5_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA9/sub-LA9_ses-4_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA11/sub-LA11_ses-4_behavior.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 15)
+Registered 15 of 15 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000986 (--missing-file-content=stream, -J 8) ===
+2026-12-20 12:57:46,536 [    INFO] Validating 15 files
+2026-12-20 12:57:59,881 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:00,362 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:00,592 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:00,608 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:00,705 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:01,206 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:01,235 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:01,347 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:03,324 [    INFO] [1/15] sub-LA9/sub-LA9_ses-5_behavior.nwb: 1 issue
+2026-12-20 12:58:04,163 [    INFO] [2/15] sub-LA9/sub-LA9_ses-4_behavior.nwb: 1 issue
+2026-12-20 12:58:04,235 [    INFO] [3/15] sub-LA9/sub-LA9_ses-1_behavior.nwb: 1 issue
+2026-12-20 12:58:04,486 [    INFO] [4/15] sub-LA11/sub-LA11_ses-2_behavior.nwb: 1 issue
+2026-12-20 12:58:04,525 [    INFO] [5/15] sub-LA9/sub-LA9_ses-3_behavior.nwb: 1 issue
+2026-12-20 12:58:04,825 [    INFO] [6/15] sub-LA11/sub-LA11_ses-3_behavior.nwb: 1 issue
+2026-12-20 12:58:04,864 [    INFO] [7/15] sub-LA11/sub-LA11_ses-4_behavior.nwb: 1 issue
+2026-12-20 12:58:05,389 [    INFO] [8/15] sub-LA11/sub-LA11_ses-1_behavior.nwb: 1 issue
+2026-12-20 12:58:08,386 [    INFO] [9/15] sub-LA3/sub-LA3_ses-3_behavior.nwb: 1 issue
+2026-12-20 12:58:09,554 [    INFO] [10/15] sub-LA12/sub-LA12_ses-4_behavior.nwb: 1 issue
+2026-12-20 12:58:09,835 [    INFO] [11/15] sub-LA12/sub-LA12_ses-2_behavior.nwb: 1 issue
+2026-12-20 12:58:10,656 [    INFO] [12/15] sub-LA8/sub-LA8_ses-2_behavior.nwb: 1 issue
+2026-12-20 12:58:10,663 [    INFO] [13/15] sub-LA12/sub-LA12_ses-1_behavior.nwb: 1 issue
+2026-12-20 12:58:10,683 [    INFO] [14/15] sub-LA12/sub-LA12_ses-3_behavior.nwb: 1 issue
+2026-12-20 12:58:10,966 [    INFO] [15/15] sub-LA8/sub-LA8_ses-1_behavior.nwb: 1 issue
+2026-12-20 12:58:12,167 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 30
+By severity:
+  WARNING: 15
+  INFO: 15
+By validator:
+  dandi: 15
+  nwbinspector: 15
+By standard:
+  DANDI-LAYOUT: 15
+  N/A: 15
+2026-12-20 12:58:12,167 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.57.43Z-4016.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-20 12:58:13,079 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.58.13Z-9125.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000986/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-20T12:58:16+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 000986 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000986 --output ./derivatives bash './code/run.sh' '.' '000986' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000986/draft/dandiset.yaml?versionId=Yr7X6eJ74R4FWq0sBqJArCfy5RK0NipJ'
+Log files location: ./logs/duct_
+Wall Clock Time: 38.657 sec
+Memory Peak Usage (RSS): 2.8 GB
+Memory Average Usage (RSS): 1.2 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 179.9 GB
+Memory Peak Percentage: 16.20%
+Memory Average Percentage: 6.82%
+CPU Peak Usage: 443.40%
+Average CPU Usage: 276.45%
+

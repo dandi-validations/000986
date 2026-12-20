@@ -1,0 +1,47 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-20 12:57:46,536 [    INFO] Validating 15 files
+2026-12-20 12:57:59,881 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:00,362 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:00,592 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:00,608 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:00,705 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:01,206 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:01,235 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:01,347 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:58:03,324 [    INFO] [1/15] sub-LA9/sub-LA9_ses-5_behavior.nwb: 1 issue
+2026-12-20 12:58:04,163 [    INFO] [2/15] sub-LA9/sub-LA9_ses-4_behavior.nwb: 1 issue
+2026-12-20 12:58:04,235 [    INFO] [3/15] sub-LA9/sub-LA9_ses-1_behavior.nwb: 1 issue
+2026-12-20 12:58:04,486 [    INFO] [4/15] sub-LA11/sub-LA11_ses-2_behavior.nwb: 1 issue
+2026-12-20 12:58:04,525 [    INFO] [5/15] sub-LA9/sub-LA9_ses-3_behavior.nwb: 1 issue
+2026-12-20 12:58:04,825 [    INFO] [6/15] sub-LA11/sub-LA11_ses-3_behavior.nwb: 1 issue
+2026-12-20 12:58:04,864 [    INFO] [7/15] sub-LA11/sub-LA11_ses-4_behavior.nwb: 1 issue
+2026-12-20 12:58:05,389 [    INFO] [8/15] sub-LA11/sub-LA11_ses-1_behavior.nwb: 1 issue
+2026-12-20 12:58:08,386 [    INFO] [9/15] sub-LA3/sub-LA3_ses-3_behavior.nwb: 1 issue
+2026-12-20 12:58:09,554 [    INFO] [10/15] sub-LA12/sub-LA12_ses-4_behavior.nwb: 1 issue
+2026-12-20 12:58:09,835 [    INFO] [11/15] sub-LA12/sub-LA12_ses-2_behavior.nwb: 1 issue
+2026-12-20 12:58:10,656 [    INFO] [12/15] sub-LA8/sub-LA8_ses-2_behavior.nwb: 1 issue
+2026-12-20 12:58:10,663 [    INFO] [13/15] sub-LA12/sub-LA12_ses-1_behavior.nwb: 1 issue
+2026-12-20 12:58:10,683 [    INFO] [14/15] sub-LA12/sub-LA12_ses-3_behavior.nwb: 1 issue
+2026-12-20 12:58:10,966 [    INFO] [15/15] sub-LA8/sub-LA8_ses-1_behavior.nwb: 1 issue
+2026-12-20 12:58:12,167 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 30
+By severity:
+  WARNING: 15
+  INFO: 15
+By validator:
+  dandi: 15
+  nwbinspector: 15
+By standard:
+  DANDI-LAYOUT: 15
+  N/A: 15
+2026-12-20 12:58:12,167 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.57.43Z-4016.log
+2026-12-20 12:58:13,079 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.58.13Z-9125.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 

@@ -1,0 +1,55 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000986 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA11/sub-LA11_ses-2_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA11/sub-LA11_ses-1_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA11/sub-LA11_ses-3_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA12/sub-LA12_ses-1_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA12/sub-LA12_ses-2_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA12/sub-LA12_ses-3_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA3/sub-LA3_ses-3_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA12/sub-LA12_ses-4_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA8/sub-LA8_ses-1_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA8/sub-LA8_ses-2_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA9/sub-LA9_ses-3_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA9/sub-LA9_ses-1_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA9/sub-LA9_ses-5_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA9/sub-LA9_ses-4_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000986/sub-LA11/sub-LA11_ses-4_behavior.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 15)
+Registered 15 of 15 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000986 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 0
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/000986/000986/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000986/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
